@@ -1,0 +1,13 @@
+# Local Terraform directories
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Private keys
+*.pem
+
+# Crash logs
+crash.log
