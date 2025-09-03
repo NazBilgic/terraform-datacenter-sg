@@ -37,23 +37,22 @@ Copy code
 Initialize Terraform:
 
 bash
-Copy code
+
 terraform init
 Review the plan:
 
 bash
-Copy code
+
 terraform plan
 Apply configuration:
 
 bash
-Copy code
+
 terraform apply -auto-approve
 Verification
 List security groups to confirm creation:
 
-bash
-Copy code
+
 aws ec2 describe-security-groups --endpoint-url=http://aws:4566
 Expected result should include a group named datacenter-sg with the defined inbound and outbound rules.
 
